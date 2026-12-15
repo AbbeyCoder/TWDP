@@ -1,6 +1,6 @@
 # TWDP Data Analysis — Sales Data Exploration
 
-Coursework notebook from the **Technical Workforce Development Programme (TWDP), Data Analysis** — a 12-week programme completed in November 2026.
+Coursework notebook from the **Technical Workforce Development Programme (TWDP), Data Analysis** — a 12-week programme completed in November 2026. The programme taught four tools: **Excel, SQL, Power BI and Python**; this notebook is the Python part of that training.
 
 The notebook explores a 1,000-row sales dataset with 14 columns, including sale date, sales representative, region, product category, quantity, unit cost and price, customer type, discount and payment method.
 
@@ -14,7 +14,11 @@ The notebook explores a 1,000-row sales dataset with 14 columns, including sale 
 - Compares transaction counts by customer type and payment method
 - Shows the distribution of order quantities by product category with a boxplot
 
-## Tools
+## Tools taught in the programme
+
+Excel · SQL · Power BI · Python
+
+## Tools used in this notebook
 
 Python · pandas · NumPy · Matplotlib · Seaborn · Jupyter Notebook
 
