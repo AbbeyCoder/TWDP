@@ -28,5 +28,5 @@ The CSV used in the notebook was a local course file and is not included in this
 
 ## Author
 
-**Abbey (Abiodun Emmanuel Bambe)** — marine engineer, front-end developer, and data-analysis learner.
+**Abiodun Bambe** — Marine Engineer, Product Engineer and Data Analyst at Operib.
 GitHub: [@AbbeyCoder](https://github.com/AbbeyCoder)
