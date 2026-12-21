@@ -1,0 +1,151 @@
+Order ID,Order Date,Customer Name,Product,Category,Quantity,Unit Price,Total Revenue,Percent Tax,Tax Amount,Profit,Region,Regional Manager,Payment Method,Status Cleaned,QTY Category,Unit P Category
+ORD-1001,,Customer 068,Cooking Oil 3L,Groceries,4,8200,32800,0.075,2460,30340,Kano,Yusuf Bello,Bank Transfer,Pending,Small,Medium
+ORD-1002,2024-03-20,Customer 071,Bookshelf,Furniture,6,27500,165000,,12375,152625,Kano,Yusuf Bello,Card,Cancelled,Bulk,High Value
+ORD-1003,2024-12-26,Customer 037,Usb Flash Drive,Electronics,7,3200,22400,,1680,20720,Abuja,Ibrahim Musa,Cash,Pending,Bulk,Low
+ORD-1004,2024-09-30,Customer 007,School Bag,Stationery,1,3800,3800,,285,3515,Port Harcourt,Grace Williams,Transfer,Delivered,Small,Low
+ORD-1005,2024-07-21,Customer 013,Rice 5Kg,Groceries,7,6500,45500,,3413,42088,Ibadan,Tunde Adeyemi,Card,Delivered,Bulk,Medium
+ORD-1006,2024-07-16,Customer 054,Bookshelf,Furniture,2,29000,58000,,4350,53650,Port Harcourt,Grace Williams,Card,Pending,Small,High Value
+ORD-1007,,Customer 101,Men'S T-Shirt,Clothing,3,6000,18000,,1350,16650,Lagos,Chidinma Okafor,Cash,Cancelled,Small,Medium
+ORD-1009,,Customer 002,Ladies' Sandals,Clothing,1,8500,8500,,638,7863,Kano,Yusuf Bello,Card,Pending,Small,Medium
+ORD-1010,2024-12-19,Customer 047,Rice 5Kg,Groceries,4,6500,26000,,1950,24050,Lagos,Chidinma Okafor,Pos,Pending,Small,Medium
+ORD-1011,2024-01-17,Customer 070,Bluetooth Headset,Electronics,8,12500,100000,,7500,92500,Kano,Yusuf Bello,Card,Delivered,Bulk,Medium
+ORD-1012,2024-01-28,Customer 114,Bookshelf,Furniture,7,28500,199500,,14963,184538,Abuja,Ibrahim Musa,Bank Transfer,In Transit,Bulk,High Value
+ORD-1013,2024-05-01,Customer 089,Wireless Mouse,Electronics,4,5000,20000,,1500,18500,Port Harcourt,Grace Williams,Pos,Cancelled,Small,Low
+ORD-1014,2024-10-04,Customer 032,Bluetooth Headset,Electronics,3,0,0,,0,0,Lagos,Chidinma Okafor,Card,Delivered,Small,Low
+ORD-1015,2024-10-18,Customer 082,Study Table,Furniture,5,42000,210000,,15750,194250,Abuja,Ibrahim Musa,Cash,Delivered,Bulk,High Value
+ORD-1016,2024-02-07,Customer 035,Power Bank,Electronics,6,9500,57000,,4275,52725,Port Harcourt,Grace Williams,Card,Cancelled,Bulk,Medium
+ORD-1017,,Customer 009,School Bag,Stationery,5,3800,19000,,1425,17575,Ibadan,Tunde Adeyemi,Transfer,Pending,Bulk,Low
+ORD-1018,,Customer 005,Rice 5Kg,Groceries,2,6500,13000,,975,12025,Port Harcourt,Grace Williams,Bank Transfer,In Transit,Small,Medium
+ORD-1019,2024-12-19,Customer 075,Study Table,Furniture,7,42000,294000,,22050,271950,Port Harcourt,Grace Williams,Cash,Pending,Bulk,High Value
+ORD-1020,,Customer 124,Usb Flash Drive,Electronics,1,3200,3200,,240,2960,Kano,Yusuf Bello,Transfer,Pending,Small,Low
+ORD-1021,2024-08-28,Customer 004,Sofa Set,Furniture,1,500,500,,38,463,Port Harcourt,Grace Williams,Card,Pending,Small,Low
+ORD-1022,2024-01-15,Customer 012,Wall Clock,Furniture,6,5800,34800,,2610,32190,Lagos,Chidinma Okafor,Transfer,Pending,Bulk,Medium
+ORD-1023,2024-10-02,Customer 066,Kids Jacket,Clothing,5,6700,33500,,2513,30988,Port Harcourt,Grace Williams,Transfer,In Transit,Bulk,Medium
+ORD-1024,2024-06-03,Customer 062,Ball Pen Box,Stationery,6,1300,7800,,585,7215,Abuja,Ibrahim Musa,Card,Delivered,Bulk,Low
+ORD-1025,2024-04-30,Customer 129,Power Bank,Electronics,2,10500,21000,,1575,19425,Abuja,Ibrahim Musa,Bank Transfer,Cancelled,Small,Medium
+ORD-1026,2024-04-22,Customer 091,Study Table,Furniture,8,43000,344000,,25800,318200,Ibadan,Tunde Adeyemi,Bank Transfer,In Transit,Bulk,High Value
+ORD-1027,2024-08-31,Customer 001,Printer Paper,Stationery,5,2500,12500,,938,11563,Abuja,Ibrahim Musa,Cash,Cancelled,Bulk,Low
+ORD-1028,2024-12-21,Customer 080,Notebook Pack,Stationery,7,0,0,,0,0,Kano,Yusuf Bello,Card,Cancelled,Bulk,Low
+ORD-1030,,Customer 115,Sofa Set,Furniture,1,150500,150500,,11288,139213,Abuja,Ibrahim Musa,Card,In Transit,Small,High Value
+ORD-1031,2024-02-12,Customer 026,Desk Lamp,Electronics,6,6100,36600,,2745,33855,Port Harcourt,Grace Williams,Transfer,Delivered,Bulk,Medium
+ORD-1032,2024-06-28,Customer 019,Bluetooth Headset,Electronics,1,12000,12000,,900,11100,Abuja,Ibrahim Musa,Card,Pending,Small,Medium
+ORD-1033,2024-02-28,Customer 015,Ball Pen Box,Stationery,7,800,5600,,420,5180,Lagos,Chidinma Okafor,Transfer,Delivered,Bulk,Low
+ORD-1034,2024-10-16,Customer 037,Study Table,Furniture,1,42500,42500,,3188,39313,Lagos,Chidinma Okafor,Cash,Cancelled,Small,High Value
+ORD-1035,,Customer 064,Kids Jacket,Clothing,4,5700,22800,,1710,21090,Port Harcourt,Grace Williams,Transfer,Cancelled,Small,Medium
+ORD-1036,2024-06-15,Customer 125,Power Bank,Electronics,1,9500,9500,,713,8788,Lagos,Chidinma Okafor,Cash,Cancelled,Small,Medium
+ORD-1037,2024-01-09,Customer 087,Spaghetti Pack,Groceries,6,2200,13200,,990,12210,Port Harcourt,Grace Williams,Bank Transfer,Pending,Bulk,Low
+ORD-1038,2024-10-01,Customer 081,Rice 5Kg,Groceries,5,6500,32500,,2438,30063,Port Harcourt,Grace Williams,Cash,Delivered,Bulk,Medium
+ORD-1039,,Customer 006,Notebook Pack,Stationery,5,2000,10000,,750,9250,Port Harcourt,Grace Williams,Card,Pending,Bulk,Low
+ORD-1040,,Customer 103,Office Chair,Furniture,7,36000,252000,,18900,233100,Abuja,Ibrahim Musa,Bank Transfer,Cancelled,Bulk,High Value
+ORD-1041,,Customer 014,Ladies' Sandals,Clothing,3,8500,25500,,1913,23588,Lagos,Chidinma Okafor,Bank Transfer,Cancelled,Small,Medium
+ORD-1042,2024-08-20,Customer 084,Ladies' Sandals,Clothing,4,8500,34000,,2550,31450,Abuja,Ibrahim Musa,Card,Delivered,Small,Medium
+ORD-1043,2024-08-27,Customer 049,Ladies' Sandals,Clothing,1,8500,8500,,638,7863,Ibadan,Tunde Adeyemi,Card,Delivered,Small,Medium
+ORD-1044,2024-12-10,Customer 126,Desk Lamp,Electronics,8,5600,44800,,3360,41440,Ibadan,Tunde Adeyemi,Bank Transfer,Delivered,Bulk,Medium
+ORD-1045,2024-03-23,Customer 061,Power Bank,Electronics,8,9500,76000,,5700,70300,Port Harcourt,Grace Williams,Cash,In Transit,Bulk,Medium
+ORD-1046,,Customer 069,Printer Paper,Stationery,3,3000,9000,,675,8325,Kano,Yusuf Bello,Card,Pending,Small,Low
+ORD-1047,2024-02-17,Customer 033,Wireless Mouse,Electronics,5,5000,25000,,1875,23125,Kano,Yusuf Bello,Bank Transfer,In Transit,Bulk,Low
+ORD-1048,2024-03-10,Customer 109,Kids Jacket,Clothing,5,7200,36000,,2700,33300,Ibadan,Tunde Adeyemi,Bank Transfer,Delivered,Bulk,Medium
+ORD-1049,2024-10-05,Customer 105,Power Bank,Electronics,7,6780,47460,,3560,43901,Kano,Yusuf Bello,Card,Cancelled,Bulk,Medium
+ORD-1050,2024-02-21,Customer 052,Desk Lamp,Electronics,3,7000,21000,,1575,19425,Port Harcourt,Grace Williams,Card,Cancelled,Small,Medium
+ORD-1051,2024-11-16,Customer 130,Sofa Set,Furniture,5,149500,747500,,56063,691438,Kano,Yusuf Bello,Card,Cancelled,Bulk,High Value
+ORD-1052,2024-01-28,Customer 114,Bookshelf,Furniture,7,28500,199500,,14963,184538,Abuja,Ibrahim Musa,Bank Transfer,In Transit,Bulk,High Value
+ORD-1053,2024-01-29,Customer 036,Bluetooth Headset,Electronics,3,13000,39000,,2925,36075,Kano,Yusuf Bello,Transfer,Cancelled,Small,Medium
+ORD-1054,2024-08-23,Customer 056,Printer Paper,Stationery,6,2500,15000,,1125,13875,Kano,Yusuf Bello,Transfer,Cancelled,Bulk,Low
+ORD-1055,,Customer 107,Spaghetti Pack,Groceries,1,700,700,,53,648,Ibadan,Tunde Adeyemi,Bank Transfer,Pending,Small,Low
+ORD-1056,,Customer 086,Usb Flash Drive,Electronics,1,3200,3200,,240,2960,Kano,Yusuf Bello,Cash,Delivered,Small,Low
+ORD-1057,,Customer 030,Bookshelf,Furniture,5,28000,140000,,10500,129500,Lagos,Chidinma Okafor,Card,Delivered,Bulk,High Value
+ORD-1058,2024-07-21,Customer 082,Wall Clock,Furniture,6,4800,28800,,2160,26640,Kano,Yusuf Bello,Pos,Cancelled,Bulk,Low
+ORD-1059,2024-06-03,Customer 083,Printer Paper,Stationery,3,2500,7500,,563,6938,Ibadan,Tunde Adeyemi,Card,Cancelled,Small,Low
+ORD-1060,2024-05-23,Customer 111,School Bag,Stationery,6,5000,30000,,2250,27750,Abuja,Ibrahim Musa,Bank Transfer,Delivered,Bulk,Low
+ORD-1061,2024-06-19,Customer 092,Wireless Mouse,Electronics,4,4500,18000,,1350,16650,Ibadan,Tunde Adeyemi,Transfer,Delivered,Small,Low
+ORD-1062,2024-01-14,Customer 072,Ball Pen Box,Stationery,1,300,300,,23,278,Lagos,Chidinma Okafor,Bank Transfer,Cancelled,Small,Low
+ORD-1063,2024-11-10,Customer 098,Kids Jacket,Clothing,2,6700,13400,,1005,12395,Lagos,Chidinma Okafor,Cash,Delivered,Small,Medium
+ORD-1064,2024-06-15,Customer 017,Desk Lamp,Electronics,4,5600,22400,,1680,20720,Kano,Yusuf Bello,Bank Transfer,Cancelled,Small,Medium
+ORD-1065,2024-05-10,Customer 094,Bookshelf,Furniture,6,29000,174000,,13050,160950,Lagos,Chidinma Okafor,Pos,In Transit,Bulk,High Value
+ORD-1066,2024-08-04,Customer 097,Usb Flash Drive,Electronics,4,3200,12800,,960,11840,Ibadan,Tunde Adeyemi,Card,Pending,Small,Low
+ORD-1067,,Customer 119,Wall Clock,Furniture,5,3000,15000,,1125,13875,Port Harcourt,Grace Williams,Cash,Delivered,Bulk,Low
+ORD-1069,2024-11-20,Customer 055,Sofa Set,Furniture,6,151000,906000,,67950,838050,Ibadan,Tunde Adeyemi,Card,Delivered,Bulk,High Value
+ORD-1070,2024-12-04,Customer 046,Office Chair,Furniture,2,36000,72000,,5400,66600,Kano,Yusuf Bello,Transfer,Delivered,Small,High Value
+ORD-1071,2024-04-18,Customer 046,Wireless Mouse,Electronics,4,4500,18000,,1350,16650,Lagos,Chidinma Okafor,Card,Cancelled,Small,Low
+ORD-1072,2024-10-20,Customer 003,Power Bank,Electronics,8,9500,76000,,5700,70300,Lagos,Chidinma Okafor,Card,Pending,Bulk,Medium
+ORD-1073,2024-06-07,Customer 022,Office Chair,Furniture,6,35000,210000,,15750,194250,Abuja,Ibrahim Musa,Card,Pending,Bulk,High Value
+ORD-1074,2024-11-17,Customer 051,Office Chair,Furniture,6,35000,210000,,15750,194250,Abuja,Ibrahim Musa,Card,Cancelled,Bulk,High Value
+ORD-1076,2024-09-16,Customer 029,Desk Lamp,Electronics,2,6600,13200,,990,12210,Kano,Yusuf Bello,Pos,Delivered,Small,Medium
+ORD-1077,,Customer 121,Rice 5Kg,Groceries,2,6500,13000,,975,12025,Lagos,Chidinma Okafor,Bank Transfer,Cancelled,Small,Medium
+ORD-1078,2024-05-24,Customer 048,Usb Flash Drive,Electronics,6,3700,22200,,1665,20535,Port Harcourt,Grace Williams,Card,Cancelled,Bulk,Low
+ORD-1079,2024-12-01,Customer 128,Usb Flash Drive,Electronics,3,4200,12600,,945,11655,Lagos,Chidinma Okafor,Pos,Cancelled,Small,Low
+ORD-1080,2024-09-05,Customer 034,Rice 5Kg,Groceries,1,7500,7500,,563,6938,Abuja,Ibrahim Musa,Card,Delivered,Small,Medium
+ORD-1082,2024-01-23,Customer 010,Ball Pen Box,Stationery,4,800,3200,,240,2960,Kano,Yusuf Bello,Cash,Cancelled,Small,Low
+ORD-1083,2024-03-23,Customer 031,Kids Jacket,Clothing,2,7200,14400,,1080,13320,Lagos,Chidinma Okafor,Card,Delivered,Small,Medium
+ORD-1084,2024-02-16,Customer 076,Notebook Pack,Stationery,2,1000,2000,,150,1850,Port Harcourt,Grace Williams,Cash,Delivered,Small,Low
+ORD-1085,2024-08-28,Customer 039,Notebook Pack,Stationery,3,2500,7500,,563,6938,Ibadan,Tunde Adeyemi,Card,Pending,Small,Low
+ORD-1086,2024-11-14,Customer 095,Cooking Oil 3L,Groceries,1,8200,8200,,615,7585,Abuja,Ibrahim Musa,Transfer,Cancelled,Small,Medium
+ORD-1087,2024-12-06,Customer 116,Desk Lamp,Electronics,1,6100,6100,,458,5643,Lagos,Chidinma Okafor,Cash,Pending,Small,Medium
+ORD-1088,2024-12-02,Customer 113,Usb Flash Drive,Electronics,3,3700,11100,,833,10268,Kano,Yusuf Bello,Card,Delivered,Small,Low
+ORD-1089,2024-01-23,Customer 044,Bluetooth Headset,Electronics,1,12000,12000,,900,11100,Port Harcourt,Grace Williams,Card,Cancelled,Small,Medium
+ORD-1090,2024-08-13,Customer 118,Bookshelf,Furniture,2,27500,55000,,4125,50875,Kano,Yusuf Bello,Card,In Transit,Small,High Value
+ORD-1091,2024-06-05,Customer 096,Power Bank,Electronics,6,10000,60000,,4500,55500,Port Harcourt,Grace Williams,Card,Cancelled,Bulk,Medium
+ORD-1092,2024-11-07,Customer 120,Wireless Mouse,Electronics,3,4500,13500,,1013,12488,Port Harcourt,Grace Williams,Card,Delivered,Small,Low
+ORD-1093,2024-02-28,Customer 023,Men'S T-Shirt,Clothing,4,5000,20000,,1500,18500,Kano,Yusuf Bello,Card,Delivered,Small,Low
+ORD-1094,2024-12-15,Customer 100,Printer Paper,Stationery,3,3500,10500,,788,9713,Abuja,Ibrahim Musa,Transfer,Delivered,Small,Low
+ORD-1096,2024-07-07,Customer 106,Usb Flash Drive,Electronics,7,4200,29400,,2205,27195,Lagos,Chidinma Okafor,Cash,Delivered,Bulk,Low
+ORD-1097,,Customer 123,Usb Flash Drive,Electronics,3,3200,9600,,720,8880,Port Harcourt,Grace Williams,Cash,In Transit,Small,Low
+ORD-1098,2024-10-09,Customer 131,Men'S T-Shirt,Clothing,3,6000,18000,,1350,16650,Ibadan,Tunde Adeyemi,Card,Delivered,Small,Medium
+ORD-1099,2024-10-19,Customer 090,Men'S T-Shirt,Clothing,4,5500,22000,,1650,20350,Port Harcourt,Grace Williams,Card,Delivered,Small,Medium
+ORD-1100,2024-08-20,Customer 084,Ladies' Sandals,Clothing,4,8500,34000,,2550,31450,Abuja,Ibrahim Musa,Card,Delivered,Small,Medium
+ORD-1101,2024-11-06,Customer 067,Printer Paper,Stationery,6,2000,12000,,900,11100,Port Harcourt,Grace Williams,Bank Transfer,Delivered,Bulk,Low
+ORD-1102,,Customer 085,Study Table,Furniture,3,43000,129000,,9675,119325,Kano,Yusuf Bello,Transfer,Cancelled,Small,High Value
+ORD-1103,,Customer 022,Printer Paper,Stationery,8,2000,16000,,1200,14800,Lagos,Chidinma Okafor,Card,Pending,Bulk,Low
+ORD-1104,,Customer 041,Usb Flash Drive,Electronics,5,4200,21000,,1575,19425,Ibadan,Tunde Adeyemi,Card,Delivered,Bulk,Low
+ORD-1105,2024-03-14,Customer 117,Wall Clock,Furniture,8,4800,38400,,2880,35520,Ibadan,Tunde Adeyemi,Card,Cancelled,Bulk,Low
+ORD-1106,,Customer 057,Sofa Set,Furniture,1,149500,149500,,11213,138288,Kano,Yusuf Bello,Transfer,Delivered,Small,High Value
+ORD-1107,,Customer 016,Desk Lamp,Electronics,4,2100,8400,,630,7770,Abuja,Ibrahim Musa,Bank Transfer,Cancelled,Small,Low
+ORD-1108,2024-11-09,Customer 063,Bookshelf,Furniture,7,28000,196000,,14700,181300,Kano,Yusuf Bello,Cash,In Transit,Bulk,High Value
+ORD-1109,2024-05-06,Customer 040,School Bag,Stationery,8,4300,34400,,2580,31820,Port Harcourt,Grace Williams,Pos,Cancelled,Bulk,Low
+ORD-1110,2024-05-27,Customer 024,Notebook Pack,Stationery,5,1500,7500,,563,6938,Abuja,Ibrahim Musa,Transfer,Pending,Bulk,Low
+ORD-1111,2024-01-27,Customer 076,Cooking Oil 3L,Groceries,3,7700,23100,,1733,21368,Kano,Yusuf Bello,Transfer,Pending,Small,Medium
+ORD-1112,,Customer 088,Office Chair,Furniture,7,35000,245000,,18375,226625,Port Harcourt,Grace Williams,Card,Pending,Bulk,High Value
+ORD-1113,,Customer 094,Ladies' Sandals,Clothing,3,8500,25500,,1913,23588,Abuja,Ibrahim Musa,Cash,Pending,Small,Medium
+ORD-1114,2024-11-23,Customer 042,Ball Pen Box,Stationery,6,300,1800,,135,1665,Port Harcourt,Grace Williams,Transfer,Cancelled,Bulk,Low
+ORD-1115,2024-01-06,Customer 058,Desk Lamp,Electronics,5,5600,28000,,2100,25900,Port Harcourt,Grace Williams,Transfer,Delivered,Bulk,Medium
+ORD-1116,2024-10-08,Customer 102,Usb Flash Drive,Electronics,8,3200,25600,,1920,23680,Lagos,Chidinma Okafor,Card,Delivered,Bulk,Low
+ORD-1117,2024-03-17,Customer 076,Rice 5Kg,Groceries,8,7000,56000,,4200,51800,Abuja,Ibrahim Musa,Bank Transfer,Delivered,Bulk,Medium
+ORD-1118,2024-01-02,Customer 127,Wireless Mouse,Electronics,1,4000,4000,,300,3700,Kano,Yusuf Bello,Transfer,Cancelled,Small,Low
+ORD-1119,2024-07-14,Customer 053,Usb Flash Drive,Electronics,2,4200,8400,,630,7770,Kano,Yusuf Bello,Card,Pending,Small,Low
+ORD-1120,2024-10-05,Customer 045,Ladies' Sandals,Clothing,2,1000,2000,,150,1850,Ibadan,Tunde Adeyemi,Transfer,Pending,Small,Low
+ORD-1122,2024-12-26,Customer 046,Printer Paper,Stationery,1,2500,2500,,188,2313,Abuja,Ibrahim Musa,Cash,Pending,Small,Low
+ORD-1123,2024-05-20,Customer 052,Cooking Oil 3L,Groceries,6,7700,46200,,3465,42735,Ibadan,Tunde Adeyemi,Cash,Cancelled,Bulk,Medium
+ORD-1125,2024-04-25,Customer 025,Wall Clock,Furniture,7,4800,33600,,2520,31080,Port Harcourt,Grace Williams,Bank Transfer,Cancelled,Bulk,Low
+ORD-1126,,Customer 018,Bluetooth Headset,Electronics,4,12000,48000,,3600,44400,Port Harcourt,Grace Williams,Transfer,Pending,Small,Medium
+ORD-1127,2024-12-26,Customer 099,Cooking Oil 3L,Groceries,6,7200,43200,,3240,39960,Ibadan,Tunde Adeyemi,Bank Transfer,Delivered,Bulk,Medium
+ORD-1128,2024-07-08,Customer 021,Power Bank,Electronics,1,10500,10500,,788,9713,Ibadan,Tunde Adeyemi,Cash,Pending,Small,Medium
+ORD-1129,2024-05-05,Customer 060,Sofa Set,Furniture,8,150000,1200000,,90000,1110000,Abuja,Ibrahim Musa,Pos,Cancelled,Bulk,High Value
+ORD-1130,2024-02-08,Customer 077,Bluetooth Headset,Electronics,8,13000,104000,,7800,96200,Ibadan,Tunde Adeyemi,Bank Transfer,Delivered,Bulk,Medium
+ORD-1131,,Customer 074,Wireless Mouse,Electronics,3,4000,12000,,900,11100,Ibadan,Tunde Adeyemi,Transfer,Pending,Small,Low
+ORD-1133,2024-02-10,Customer 015,Men'S T-Shirt,Clothing,1,5500,5500,,413,5088,Kano,Yusuf Bello,Bank Transfer,Delivered,Small,Medium
+ORD-1134,2024-08-10,Customer 008,Office Chair,Furniture,8,34500,276000,,20700,255300,Port Harcourt,Grace Williams,Card,Cancelled,Bulk,High Value
+ORD-1135,2024-12-30,Customer 108,Notebook Pack,Stationery,6,1500,9000,,675,8325,Lagos,Chidinma Okafor,Cash,Delivered,Bulk,Low
+ORD-1136,,Customer 083,Power Bank,Electronics,4,10000,40000,,3000,37000,Kano,Yusuf Bello,Cash,Delivered,Small,Medium
+ORD-1137,2024-03-19,Customer 038,Office Chair,Furniture,6,34500,207000,,15525,191475,Abuja,Ibrahim Musa,Card,Cancelled,Bulk,High Value
+ORD-1138,2024-02-15,Customer 073,Bookshelf,Furniture,7,60000,420000,,31500,388500,Kano,Yusuf Bello,Pos,Pending,Bulk,High Value
+ORD-1139,2024-06-03,Customer 028,Ball Pen Box,Stationery,6,800,4800,,360,4440,Kano,Yusuf Bello,Transfer,Cancelled,Bulk,Low
+ORD-1140,2024-11-13,Customer 036,Sofa Set,Furniture,4,150000,600000,,45000,555000,Kano,Yusuf Bello,Transfer,Cancelled,Small,High Value
+ORD-1141,2024-07-20,Customer 122,Power Bank,Electronics,1,10000,10000,,750,9250,Abuja,Ibrahim Musa,Transfer,Delivered,Small,Medium
+ORD-1142,2024-06-04,Customer 119,Spaghetti Pack,Groceries,8,2200,17600,,1320,16280,Ibadan,Tunde Adeyemi,Cash,In Transit,Bulk,Low
+ORD-1143,2024-02-13,Customer 112,School Bag,Stationery,7,4300,30100,,2258,27843,Kano,Yusuf Bello,Card,Delivered,Bulk,Low
+ORD-1144,2024-10-21,Customer 011,Wall Clock,Furniture,1,4800,4800,,360,4440,Kano,Yusuf Bello,Card,Delivered,Small,Low
+ORD-1145,2024-06-27,Customer 059,Rice 5Kg,Groceries,2,1500,3000,,225,2775,Lagos,Chidinma Okafor,Transfer,In Transit,Small,Low
+ORD-1146,2024-08-24,Customer 027,Wall Clock,Furniture,4,5300,21200,,1590,19610,Kano,Yusuf Bello,Transfer,Pending,Small,Medium
+ORD-1147,2024-10-01,Customer 007,Desk Lamp,Electronics,6,6600,39600,,2970,36630,Kano,Yusuf Bello,Card,Cancelled,Bulk,Medium
+ORD-1148,2024-12-27,Customer 102,Ball Pen Box,Stationery,6,1800,10800,,810,9990,Kano,Yusuf Bello,Card,Cancelled,Bulk,Low
+ORD-1149,2024-09-07,Customer 104,Ball Pen Box,Stationery,2,1300,2600,,195,2405,Ibadan,Tunde Adeyemi,Bank Transfer,Cancelled,Small,Low
+ORD-1150,2024-10-16,Customer 065,Spaghetti Pack,Groceries,8,700,5600,,420,5180,Ibadan,Tunde Adeyemi,Transfer,In Transit,Bulk,Low
+ORD-1151,,Customer 112,Bluetooth Headset,Electronics,1,12000,12000,,900,11100,Lagos,Chidinma Okafor,Card,Pending,Small,Medium
+ORD-1152,2024-11-08,Customer 020,Usb Flash Drive,Electronics,3,3200,9600,,720,8880,Port Harcourt,Grace Williams,Pos,Delivered,Small,Low
+ORD-1153,2024-12-01,Customer 043,Bluetooth Headset,Electronics,8,12000,96000,,7200,88800,Kano,Yusuf Bello,Bank Transfer,Delivered,Bulk,Medium
+ORD-1155,2024-05-22,Customer 078,Sofa Set,Furniture,8,150000,1200000,,90000,1110000,Lagos,Chidinma Okafor,Cash,Pending,Bulk,High Value
+ORD-1156,2024-05-25,Customer 110,Spaghetti Pack,Groceries,1,1700,1700,,128,1573,Lagos,Chidinma Okafor,Card,Cancelled,Small,Low
+ORD-1157,2024-06-03,Customer 063,Notebook Pack,Stationery,1,1500,1500,,113,1388,Lagos,Chidinma Okafor,Transfer,Pending,Small,Low
+ORD-1158,2024-02-09,Customer 079,Wireless Mouse,Electronics,7,5000,35000,,2625,32375,Lagos,Chidinma Okafor,Cash,Delivered,Bulk,Low
+ORD-1159,2024-06-02,Customer 093,Power Bank,Electronics,1,3200,3200,,240,2960,Kano,Yusuf Bello,Transfer,Delivered,Small,Low
+ORD-1160,2024-02-21,Customer 050,Rice 5Kg,Groceries,5,6500,32500,,2438,30063,Ibadan,Tunde Adeyemi,Transfer,Delivered,Bulk,Medium

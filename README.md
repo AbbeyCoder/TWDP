@@ -1,32 +1,53 @@
-# TWDP Data Analysis — Sales Data Exploration
+# TWDP Data Analysis Coursework
 
-Coursework notebook from the **Technical Workforce Development Programme (TWDP), Data Analysis** — a 12-week programme completed in November 2026. The programme taught four tools: **Excel, SQL, Power BI and Python**; this notebook is the Python part of that training.
+Coursework projects by Abiodun Bambe from the TWDP data analysis programme, covering Excel, SQL, Power BI and Python. Training work, labelled plainly. Not client results.
 
-The notebook explores a 1,000-row sales dataset with 14 columns, including sale date, sales representative, region, product category, quantity, unit cost and price, customer type, discount and payment method.
+## Excel: Sales Performance Dashboard
 
-## What the notebook does
+`excel/Sales_Dashboard.xlsx`
 
-- Loads the dataset with pandas and checks its shape and column types
-- Parses sale dates and reviews descriptive statistics
-- Checks for missing values and duplicate rows
-- Charts total sales by region
-- Plots cumulative revenue over time
-- Compares transaction counts by customer type and payment method
-- Shows the distribution of order quantities by product category with a boxplot
+49 cleaned orders, January to May 2026, 7 cities, amounts in naira. Five sheets: Dashboard, Insights & Actions, Summary, Clean_Data and Cleaning Log. Eight charts, KPI formulas, summary tables and a what-if calculator.
 
-## Tools taught in the programme
+Headline numbers, read from the workbook itself:
 
-Excel · SQL · Power BI · Python
+- Total revenue ₦43.25M, total profit ₦9.37M, profit margin 21.7%
+- Average order value ₦882,692, average discount 6.9%, average days to ship 4.7
+- Laptops are 27% of revenue at a 10.9% margin. Accessories are 21% of revenue and 36% of profit.
+- Margin falls from 35.3% with no discount to 10.8% at 11 to 15% discount.
+- Kano orders take about 16 days to ship against about 3 in Lagos.
 
-## Tools used in this notebook
+Limits stated in the workbook: small samples per city and salesperson, one missing order ID, and three ship dates before their order dates. Splits are pointers, not proof.
 
-Python · pandas · NumPy · Matplotlib · Seaborn · Jupyter Notebook
+## SQL: hospital patients and doctors
 
-## Note on the data
+`sql/LMS_Project.sql`, with query screenshots in `screenshots/`
 
-The CSV used in the notebook was a local course file and is not included in this repository. The notebook is kept as evidence of the analysis steps and charts produced during the programme; to rerun it, place a compatible `sales_data.csv` beside the notebook and update the file path in the first cell.
+T-SQL coursework over Patients and Doctors tables: filters, DISTINCT, COUNT and AVG, GROUP BY with HAVING, CASE age and stay bands, date parts with YEAR and DATENAME, and joins for doctor workload.
 
-## Author
+This is a corrected copy. Corrections made before publishing, original kept private:
 
-**Abiodun Bambe** — Marine Engineer, Product Engineer and Data Analyst at Operib.
-GitHub: [@AbbeyCoder](https://github.com/AbbeyCoder)
+- Average stay above 4 days now filters with HAVING AVG, not WHERE.
+- Doctor with the highest patient count now orders by the count descending and counts patients, not joined rows.
+- Middle-aged band is 40 to 59 inclusive. Age 59 no longer falls into Senior.
+- Admission date uses an ISO date literal, and two missing statement endings were added.
+
+## Power BI: Student Enrollment and Performance Dashboard
+
+`power-bi/Student_Performance_Dashboard.pdf`
+
+22 students, 39 enrollments, average score 79.08. Enrollments and average score by course, students by programme.
+
+## Python: pandas, Matplotlib, Seaborn
+
+`python/orders_analysis.py` with `python/orders_public.csv` and charts.
+
+150 orders, January to December 2024. Recorded revenue ₦11,659,060.
+Kano highest region revenue at ₦3,207,360. Furniture is about 79% of
+revenue. Only 52 orders delivered, 47 cancelled, so recorded revenue
+includes cancelled orders and is labelled that way. Emails removed and
+customer names anonymised in the public data copy. Script reruns with
+pandas, Matplotlib and Seaborn.
+
+## What this proves
+
+Excel cleaning, formulas, dashboards and insight writing. SQL querying, grouping and joins. Power BI dashboard building. Python data handling and charts with pandas, Matplotlib and Seaborn.
